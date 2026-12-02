@@ -1,0 +1,10 @@
+target/
+*.jar
+*.class
+*.log
+.DS_Store
+.idea/
+*.iml
+.vscode/
+data/
+*.json
